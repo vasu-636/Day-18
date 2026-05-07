@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 18 - Dashboard UI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="d-flex" id="wrapper">
+        <div class="bg-dark text-white shadow" id="sidebar-wrapper">
+            <div class="sidebar-heading text-center py-4 primary-text fs-4 fw-bold text-uppercase border-bottom">
+                <i class="fas fa-chart-pie me-2"></i>DashBoard
+            </div>
+            <div class="list-group list-group-flush my-3">
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text active">
+                    <i class="fas fa-tachometer-alt me-2"></i>Overview
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="fas fa-users me-2"></i>Customers
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="fas fa-box-open me-2"></i>Orders
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="fas fa-chart-line me-2"></i>Analytics
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="fas fa-envelope me-2"></i>Messages
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="fas fa-cog me-2"></i>Settings
+                </a>
+                <a href="#" class="list-group-item list-group-item-action bg-transparent text-danger fw-bold mt-auto">
+                    <i class="fas fa-sign-out-alt me-2"></i>Logout
+                </a>
+            </div>
+        </div>
+
+        <div id="page-content-wrapper">
+            <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 px-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-bars primary-text fs-4 me-3" id="menu-toggle"></i>
+                    <h2 class="fs-4 m-0 fw-bold text-dark">Dashboard</h2>
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle second-text fw-bold d-flex align-items-center" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="https://ui-avatars.com/api/?name=John+Doe&background=0D8ABC&color=fff" alt="User Profile" class="rounded-circle me-2" width="35" height="35">
+                                John Doe
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end shadow" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#"><i class="fas fa-user-circle me-2"></i>Profile</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fas fa-sliders-h me-2"></i>Settings</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="#"><i class="fas fa-sign-out-alt me-2"></i>Logout</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="container-fluid px-4 pt-4">
+                
+                <div class="row g-4 mb-4">
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card stat-card border-0 shadow-sm rounded-4 h-100">
+                            <div class="card-body p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-muted mb-1 fw-semibold">Total Revenue</p>
+                                    <h3 class="fs-2 mb-0 fw-bold">$24,560</h3>
+                                    <small class="text-success"><i class="fas fa-arrow-up me-1"></i>12% this week</small>
+                                </div>
+                                <div class="icon-box bg-primary bg-opacity-10 text-primary rounded-circle d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-dollar-sign fs-3"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card stat-card border-0 shadow-sm rounded-4 h-100">
+                            <div class="card-body p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-muted mb-1 fw-semibold">New Users</p>
+                                    <h3 class="fs-2 mb-0 fw-bold">1,250</h3>
+                                    <small class="text-success"><i class="fas fa-arrow-up me-1"></i>5% this week</small>
+                                </div>
+                                <div class="icon-box bg-success bg-opacity-10 text-success rounded-circle d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-users fs-3"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card stat-card border-0 shadow-sm rounded-4 h-100">
+                            <div class="card-body p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-muted mb-1 fw-semibold">Total Orders</p>
+                                    <h3 class="fs-2 mb-0 fw-bold">3,890</h3>
+                                    <small class="text-danger"><i class="fas fa-arrow-down me-1"></i>2% this week</small>
+                                </div>
+                                <div class="icon-box bg-warning bg-opacity-10 text-warning rounded-circle d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-shopping-bag fs-3"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card stat-card border-0 shadow-sm rounded-4 h-100">
+                            <div class="card-body p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <p class="text-muted mb-1 fw-semibold">Site Visitors</p>
+                                    <h3 class="fs-2 mb-0 fw-bold">14,320</h3>
+                                    <small class="text-success"><i class="fas fa-arrow-up me-1"></i>18% this week</small>
+                                </div>
+                                <div class="icon-box bg-info bg-opacity-10 text-info rounded-circle d-flex justify-content-center align-items-center" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-eye fs-3"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card border-0 shadow-sm rounded-4 mb-4">
+                            <div class="card-header bg-white border-0 pt-4 pb-0 px-4 d-flex justify-content-between align-items-center">
+                                <h5 class="fw-bold mb-0">Recent Transactions</h5>
+                                <button class="btn btn-sm btn-outline-primary rounded-pill px-3">View All</button>
+                            </div>
+                            <div class="card-body p-4">
+                                <div class="table-responsive">
+                                    <table class="table table-hover align-middle mb-0">
+                                        <thead class="table-light">
+                                            <tr>
+                                                <th scope="col" class="text-muted rounded-start">ID</th>
+                                                <th scope="col" class="text-muted">Customer</th>
+                                                <th scope="col" class="text-muted">Date</th>
+                                                <th scope="col" class="text-muted">Amount</th>
+                                                <th scope="col" class="text-muted rounded-end">Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td class="fw-semibold">#TRX-001</td>
+                                                <td>
+                                                    <div class="d-flex align-items-center">
+                                                        <img src="https://ui-avatars.com/api/?name=Emma+Watson&background=random" alt="Avatar" class="rounded-circle me-2" width="30" height="30">
+                                                        <span>Emma Watson</span>
+                                                    </div>
+                                                </td>
+                                                <td>May 07, 2026</td>
+                                                <td class="fw-bold">$1,250.00</td>
+                                                <td><span class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 py-2">Completed</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="fw-semibold">#TRX-002</td>
+                                                <td>
+                                                    <div class="d-flex align-items-center">
+                                                        <img src="https://ui-avatars.com/api/?name=Michael+Jordan&background=random" alt="Avatar" class="rounded-circle me-2" width="30" height="30">
+                                                        <span>Michael Jordan</span>
+                                                    </div>
+                                                </td>
+                                                <td>May 06, 2026</td>
+                                                <td class="fw-bold">$840.50</td>
+                                                <td><span class="badge bg-warning bg-opacity-10 text-warning rounded-pill px-3 py-2">Pending</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="fw-semibold">#TRX-003</td>
+                                                <td>
+                                                    <div class="d-flex align-items-center">
+                                                        <img src="https://ui-avatars.com/api/?name=Sarah+Connor&background=random" alt="Avatar" class="rounded-circle me-2" width="30" height="30">
+                                                        <span>Sarah Connor</span>
+                                                    </div>
+                                                </td>
+                                                <td>May 05, 2026</td>
+                                                <td class="fw-bold">$320.00</td>
+                                                <td><span class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 py-2">Completed</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="fw-semibold">#TRX-004</td>
+                                                <td>
+                                                    <div class="d-flex align-items-center">
+                                                        <img src="https://ui-avatars.com/api/?name=Tony+Stark&background=random" alt="Avatar" class="rounded-circle me-2" width="30" height="30">
+                                                        <span>Tony Stark</span>
+                                                    </div>
+                                                </td>
+                                                <td>May 04, 2026</td>
+                                                <td class="fw-bold">$5,400.00</td>
+                                                <td><span class="badge bg-danger bg-opacity-10 text-danger rounded-pill px-3 py-2">Failed</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
